@@ -1,0 +1,8 @@
+{
+  "YOUTRACK_URL": "https://some-name.youtrack.cloud",
+  "YOUTRACK_TOKEN": "youtrack-token",
+  "PROJECT_ID": "0-0",
+  "TELEGRAM_TOKEN": "teli-token",
+  "CHAT_ID": "5130564253",
+  "CHECK_INTERVAL": 10
+}
